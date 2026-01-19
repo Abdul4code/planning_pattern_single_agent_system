@@ -1,0 +1,26 @@
+# Core LangChain dependencies
+langchain-core>=0.1.0
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-ollama>=0.1.0
+langchain-groq>=0.1.0
+langchain-community>=0.0.10
+
+# Vector database and embeddings
+chromadb>=0.4.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Utilities
+fire>=0.5.0
+tqdm>=4.66.0
+
+# Development (optional)
+pytest>=7.0.0
+black>=23.0.0
+isort>=5.12.0
+
+# Human-Eval benchmark dependencies
+setuptools>=65.0.0
